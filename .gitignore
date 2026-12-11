@@ -1,0 +1,21 @@
+﻿# Secrets & OAuth tokens (NEVER commit)
+.env
+credentials.json
+token.json
+client_secret_*.json
+*.db.bak
+
+# Virtual environment & caches
+venv/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Vector database & OS files
+chroma_db/
+.DS_Store
+Thumbs.db
